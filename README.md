@@ -32,6 +32,11 @@ Then:
 
 A recent Yazi version that supports `ya.input` with `realtime`, and the `filter_do`, `escape` and `toggle_all` commands.
 
+## Compatibility
+
+Works on Yazi 26.9.1 and on Yazi nightly (tested with the nightly build of 2026-12-03, `7edd4cc`).
+No specific action is needed on nightly.
+
 ## License
 
 MIT
